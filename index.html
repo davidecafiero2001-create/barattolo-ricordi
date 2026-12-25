@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Per te ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Contenitore per la pioggia di cuori -->
+  <div id="hearts-container"></div>
+
+  <!-- Controlli Musica / Playlist -->
+  <div class="music-controls">
+    <button id="music-btn" class="music-btn" title="Play / Pausa">
+      🎵 <span id="music-status">Play</span>
+    </button>
+    <button id="next-song-btn" class="music-btn" title="Canzone successiva">
+      ⏭️
+    </button>
+  </div>
+  <audio id="bg-music"></audio>
+
+  <div class="container">
+    <!-- Contatore Giorni -->
+    <div class="counter-badge">
+      Insieme da <strong id="days-count">0</strong> giorni ❤️
+    </div>
+
+    <h1>Il nostro barattolo dei ricordi</h1>
+    <p class="subtitle">Ogni volta che hai bisogno di un sorriso, pesca un bigliettino.</p>
+
+    <div class="card" id="memory-card">
+      <img id="memory-img" src="" alt="Ricordo" class="hidden">
+      <p id="memory-text">Clicca il pulsante qui sotto per iniziare ✨</p>
+      <span id="memory-date" class="date"></span>
+    </div>
+
+    <button id="draw-btn" class="primary-btn">Pesca un ricordo 💌</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
